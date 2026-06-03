@@ -1,6 +1,6 @@
 # Bacteriology — Sitio web profesional
 
-Landing page estática para **Marcela Gómez**, bacterióloga y especialista en estética facial en Bogotá. Presenta servicios clínicos y estéticos con enfoque en ciencia, seguridad microbiológica y atención personalizada.
+Landing page estática para **Marcela Garay**, bacterióloga y especialista en estética facial en Bogotá. Presenta servicios clínicos y estéticos con enfoque en ciencia, seguridad microbiológica y atención personalizada.
 
 ## Características
 
@@ -85,4 +85,4 @@ Proyecto de uso personal / profesional. Ajusta la licencia según tus necesidade
 
 ## Autor
 
-Desarrollado para el portafolio profesional de Marcela Gómez — Bacterióloga & Estética Avanzada, Bogotá.
+Desarrollado para el portafolio profesional de Marcela Garay — Bacterióloga & Estética Avanzada, Bogotá.
